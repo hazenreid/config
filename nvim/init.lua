@@ -1,5 +1,6 @@
 vim.opt.mouse = ""
-vim.opt.relativenumber = true
+vim.opt.number = true
+-- vim.opt.relativenumber = true
 
 -- Autowrite
 vim.opt.autowriteall = true

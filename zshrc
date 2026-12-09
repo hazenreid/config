@@ -25,7 +25,7 @@ cd() { builtin cd "$@"; l; }
 
 update() {
   brew update
-  brew upgrade --cask
+  brew upgrade --greedy --no-ask
   brew cleanup
 
   ~/.tmux/plugins/tpm/bin/update_plugins all

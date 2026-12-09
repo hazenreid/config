@@ -42,6 +42,16 @@ return {
             }
           },
         },
+        pickers = {
+          buffers = {
+            initial_mode = "normal",
+            mappings = {
+              n = {
+                ["s"] = "delete_buffer",
+              }
+            }
+          }
+        },
         extensions = {
           file_browser = {
             hijack_netrw = true,
